@@ -41,7 +41,7 @@ function Navbar() {
             </span>
 
             <span className="whitespace-nowrap font-serif text-[17px] font-bold leading-tight tracking-[-0.4px] text-[#294b3b] sm:text-[20px] lg:text-[22px]">
-              Government High School
+              Government Higher Secondary School
             </span>
 
             <span className="mt-1.5 text-[10px] font-semibold uppercase tracking-[1.5px] text-[#777d75] sm:text-[11px]">

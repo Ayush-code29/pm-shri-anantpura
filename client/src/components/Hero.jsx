@@ -137,7 +137,7 @@ function Hero() {
 
         <div className="hidden items-center gap-3 text-[10px] font-bold tracking-[1.5px] text-white/80 md:flex">
           <span className="h-px w-7 bg-[#c49a5a]" />
-          GOVERNMENT HIGH SCHOOL, ANANTPURA
+          GOVERNMENT HIGHER SECONDARY SCHOOL, ANANTPURA
         </div>
 
         <div className="ml-auto flex items-center gap-4 sm:gap-6">
